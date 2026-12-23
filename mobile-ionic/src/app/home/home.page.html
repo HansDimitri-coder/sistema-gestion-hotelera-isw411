@@ -1,0 +1,42 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Sistema de Gestión Hotelera</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div style="text-align: center; margin-top: 30px;">
+    <h1>Bienvenido al Sistema de Gestión Hotelera</h1>
+    <p>Administra tu hotel de manera fácil, rápida y segura.</p>
+  </div>
+
+  <h2>Panel de Administración</h2>
+
+  <ion-card button="true" [routerLink]="['/habitaciones']">
+    <ion-card-header>
+      <ion-card-title>Habitaciones</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>Gestiona las habitaciones del hotel.</ion-card-content>
+  </ion-card>
+
+  <ion-card button="true" [routerLink]="['/reservaciones']">
+    <ion-card-header>
+      <ion-card-title>Reservaciones</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>Consulta y administra las reservaciones.</ion-card-content>
+  </ion-card>
+
+  <ion-card button="true" [routerLink]="['/clientes']">
+    <ion-card-header>
+      <ion-card-title>Clientes</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>Consulta la información de los clientes.</ion-card-content>
+  </ion-card>
+
+  <ion-card button="true" [routerLink]="['/reportes']">
+    <ion-card-header>
+      <ion-card-title>Reportes</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>Consulta los reportes del hotel.</ion-card-content>
+  </ion-card>
+</ion-content>

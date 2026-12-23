@@ -1,0 +1,9 @@
+﻿node_modules/
+dist/
+.angular/
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
